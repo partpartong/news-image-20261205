@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Page — 5 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f6f1e3;
+    color: #1a1712;
+    padding: 14px 30px 8px;
+  }
+  .rule-thick { border-top: 5px solid #1a1712; }
+  .rule-thin { border-top: 1.5px solid #1a1712; }
+
+  /* ---------- masthead ---------- */
+  .masthead { text-align: center; padding-bottom: 6px; }
+  .masthead .kicker {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px; letter-spacing: 5px; text-transform: uppercase;
+    color: #8c1d18; font-weight: 700;
+  }
+  .masthead h1 {
+    font-size: 46px; line-height: 1.02; letter-spacing: 1px;
+    font-weight: 900; text-transform: uppercase; margin-top: 4px;
+  }
+  .masthead .dateline {
+    display: flex; justify-content: space-between;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 13.5px; letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 6px 2px 0; color: #3d372e;
+  }
+
+  /* ---------- headline block ---------- */
+  .headline { text-align: center; padding: 10px 6px 8px; }
+  .headline .eyebrow {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px; letter-spacing: 4px; text-transform: uppercase;
+    color: #8c1d18; font-weight: 700;
+  }
+  .headline h2 {
+    font-size: 56px; line-height: 0.98; font-weight: 900;
+    text-transform: uppercase; letter-spacing: 0.5px; margin-top: 5px;
+  }
+  .headline .deck {
+    font-size: 19px; line-height: 1.32; font-style: italic;
+    color: #33302a; margin-top: 8px; padding: 0 30px;
+  }
+
+  /* ---------- hero scene ---------- */
+  .scene { border: 2px solid #1a1712; margin-top: 4px; }
+  .scene svg { display: block; width: 100%; height: 224px; }
+  .caption {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 12.5px; line-height: 1.45; color: #4a443a;
+    padding: 7px 10px 8px; border-top: 1.5px solid #1a1712;
+    background: #efe8d3;
+  }
+  .caption b { color: #1a1712; }
+
+  /* ---------- two columns ---------- */
+  .columns { display: flex; gap: 26px; margin-top: 10px; }
+  .col { flex: 1; }
+  .col h3 {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px; letter-spacing: 3px; text-transform: uppercase;
+    border-bottom: 2.5px solid #1a1712; padding-bottom: 5px; margin-bottom: 9px;
+  }
+  .col h3 span { color: #8c1d18; }
+  .col p {
+    font-size: 15px; line-height: 1.37; margin-bottom: 7px; text-align: justify;
+  }
+  .col p b { color: #8c1d18; }
+  .col ul { list-style: none; }
+  .col li {
+    font-size: 14px; line-height: 1.34; margin-bottom: 8px;
+    padding-left: 14px; position: relative; text-align: left;
+  }
+  .col li::before {
+    content: ""; position: absolute; left: 0; top: 7px;
+    width: 7px; height: 7px; background: #8c1d18; border-radius: 50%;
+  }
+  .col li b { text-transform: uppercase; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 13px; letter-spacing: 0.6px; }
+  .dropcap::first-letter {
+    font-size: 44px; line-height: 0.85; float: left;
+    padding: 3px 7px 0 0; font-weight: 900; color: #8c1d18;
+  }
+
+  /* ---------- numbers strip ---------- */
+  .strip {
+    margin-top: 7px; border-top: 5px solid #1a1712; border-bottom: 5px solid #1a1712;
+    display: flex; padding: 6px 0 5px;
+  }
+  .stat { flex: 1; text-align: center; padding: 0 8px; }
+  .stat + .stat { border-left: 1.5px solid #b8ad93; }
+  .stat .num {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 26px; font-weight: 800; color: #8c1d18; line-height: 1;
+  }
+  .stat .lbl {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase;
+    color: #3d372e; margin-top: 4px; line-height: 1.35;
+  }
+  .footer {
+    display: flex; justify-content: space-between; margin-top: 6px;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; color: #6b6355;
+  }
+</style>
+</head>
+<body>
+  <div class="rule-thick"></div>
+
+  <header class="masthead">
+    <div class="kicker">The world in one page &middot; make.fun news-image</div>
+    <h1>The World in One Page</h1>
+    <div class="dateline">
+      <span>Saturday, 5 December 2026</span>
+      <span>Havana &middot; Beijing &middot; Washington</span>
+      <span>Price: one picture</span>
+    </div>
+  </header>
+
+  <div class="rule-thin"></div>
+
+  <section class="headline">
+    <div class="eyebrow">Lead story &mdash; Cuba &middot; Friday morning, 4 December</div>
+    <h2>Leaflets<br>Over Havana</h2>
+    <p class="deck">A mystery plane scatters independence leaflets over Havana; the city calls it
+    a &ldquo;flagrant violation&rdquo; &mdash; then a jet screams low overhead at 10:55&nbsp;a.m.</p>
+  </section>
+
+  <figure class="scene">
+    <svg viewBox="0 30 960 240" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A small propeller plane drops leaflets over Havana while a military jet flies low above the skyline">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#bfd9e8"/>
+          <stop offset="0.62" stop-color="#e8ddba"/>
+          <stop offset="1" stop-color="#f2e3b8"/>
+        </linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#7fa8b8"/>
+          <stop offset="1" stop-color="#4d7d8f"/>
+        </linearGradient>
+      </defs>
+
+      <!-- sky and sun -->
+      <rect x="0" y="0" width="960" height="300" fill="url(#sky)"/>
+      <circle cx="842" cy="52" r="34" fill="#f4c95d"/>
+      <circle cx="842" cy="52" r="46" fill="none" stroke="#f4c95d" stroke-width="2" opacity="0.55"/>
+
+      <!-- clouds -->
+      <g fill="#ffffff" opacity="0.85">
+        <ellipse cx="150" cy="48" rx="52" ry="14"/>
+        <ellipse cx="185" cy="38" rx="40" ry="12"/>
+        <ellipse cx="560" cy="30" rx="46" ry="11"/>
+      </g>
+
+      <!-- sea / Malecon -->
+      <rect x="0" y="252" width="960" height="48" fill="url(#sea)"/>
+      <g stroke="#e9f2f4" stroke-width="2" opacity="0.6">
+        <line x1="60" y1="266" x2="180" y2="266"/><line x1="420" y1="278" x2="560" y2="278"/>
+        <line x1="700" y1="264" x2="830" y2="264"/><line x1="240" y1="288" x2="360" y2="288"/>
+      </g>
+
+      <!-- Havana skyline -->
+      <g fill="#5c4a38">
+        <rect x="0" y="196" width="52" height="56"/>
+        <rect x="58" y="176" width="44" height="76"/>
+        <rect x="108" y="206" width="62" height="46"/>
+        <rect x="176" y="186" width="40" height="66"/>
+        <rect x="222" y="212" width="70" height="40"/>
+        <rect x="298" y="170" width="46" height="82"/>
+        <rect x="350" y="200" width="58" height="52"/>
+        <rect x="414" y="182" width="42" height="70"/>
+        <rect x="462" y="208" width="64" height="44"/>
+        <rect x="532" y="176" width="48" height="76"/>
+        <rect x="586" y="202" width="60" height="50"/>
+        <rect x="652" y="186" width="44" height="66"/>
+        <rect x="702" y="210" width="66" height="42"/>
+        <rect x="774" y="178" width="46" height="74"/>
+        <rect x="826" y="204" width="58" height="48"/>
+        <rect x="890" y="188" width="70" height="64"/>
+      </g>
+      <!-- Capitol dome -->
+      <g fill="#7a5c40">
+        <rect x="596" y="148" width="54" height="104"/>
+        <path d="M596 148 Q623 96 650 148 Z" fill="#8c6c4a"/>
+        <rect x="620" y="92" width="6" height="18" fill="#8c6c4a"/>
+      </g>
+      <!-- windows -->
+      <g fill="#f2e3b8" opacity="0.85">
+        <rect x="66" y="186" width="6" height="9"/><rect x="82" y="186" width="6" height="9"/>
+        <rect x="66" y="204" width="6" height="9"/><rect x="82" y="204" width="6" height="9"/>
+        <rect x="306" y="182" width="6" height="9"/><rect x="322" y="182" width="6" height="9"/>
+        <rect x="306" y="200" width="6" height="9"/><rect x="540" y="188" width="6" height="9"/>
+        <rect x="556" y="188" width="6" height="9"/><rect x="782" y="190" width="6" height="9"/>
+        <rect x="798" y="190" width="6" height="9"/><rect x="898" y="200" width="6" height="9"/>
+      </g>
+
+      <!-- leaflet plane (small propeller plane, upper left) -->
+      <g transform="translate(215,86)">
+        <path d="M0 0 L58 8 L0 16 L-14 8 Z" fill="#e8e2d0" stroke="#3a332a" stroke-width="2"/>
+        <path d="M52 8 L78 2 L78 14 Z" fill="#c9b98a" stroke="#3a332a" stroke-width="2"/>
+        <path d="M14 0 L22 -14 L30 0 Z" fill="#d8cfb2" stroke="#3a332a" stroke-width="2"/>
+        <path d="M14 16 L22 30 L30 16 Z" fill="#d8cfb2" stroke="#3a332a" stroke-width="2"/>
+        <ellipse cx="82" cy="8" rx="3" ry="13" fill="none" stroke="#3a332a" stroke-width="2.5"/>
+        <circle cx="20" cy="8" r="4" fill="#8c1d18"/>
+      </g>
+      <!-- falling leaflets -->
+      <g fill="#ffffff" stroke="#9a917c" stroke-width="1">
+        <rect x="252" y="112" width="16" height="21" transform="rotate(14 260 122)"/>
+        <rect x="282" y="138" width="16" height="21" transform="rotate(-10 290 148)"/>
+        <rect x="238" y="162" width="16" height="21" transform="rotate(24 246 172)"/>
+        <rect x="300" y="176" width="16" height="21" transform="rotate(-18 308 186)"/>
+        <rect x="266" y="204" width="16" height="21" transform="rotate(8 274 214)"/>
+      </g>
+      <g font-family="Georgia, serif" font-size="9" fill="#8c1d18" text-anchor="middle">
+        <text x="260" y="126" transform="rotate(14 260 122)">&#9733;</text>
+        <text x="290" y="152" transform="rotate(-10 290 148)">&#9733;</text>
+      </g>
+
+      <!-- military jet (olive green L-39, upper right) -->
+      <g transform="translate(640,80)">
+        <path d="M0 6 L96 0 L128 6 L96 12 Z" fill="#5b6b3a" stroke="#2e3620" stroke-width="2"/>
+        <path d="M96 0 L118 -16 L126 -14 L104 6 Z" fill="#4a5730" stroke="#2e3620" stroke-width="2"/>
+        <path d="M96 12 L118 28 L126 26 L104 6 Z" fill="#4a5730" stroke="#2e3620" stroke-width="2"/>
+        <path d="M18 6 L4 -8 L12 -10 L26 4 Z" fill="#5b6b3a" stroke="#2e3620" stroke-width="2"/>
+        <path d="M18 6 L4 20 L12 22 L26 8 Z" fill="#5b6b3a" stroke="#2e3620" stroke-width="2"/>
+        <circle cx="112" cy="6" r="3.5" fill="#d8cfb2"/>
+      </g>
+      <!-- jet trail -->
+      <path d="M640 86 L470 94" stroke="#ffffff" stroke-width="3" opacity="0.7" stroke-dasharray="14 8"/>
+      <!-- Cuban flag on jet tail note -->
+      <g transform="translate(618,60)">
+        <rect x="0" y="0" width="26" height="16" fill="#ffffff" stroke="#2e3620" stroke-width="1"/>
+        <rect x="0" y="0" width="26" height="3.2" fill="#002a8f"/>
+        <rect x="0" y="6.4" width="26" height="3.2" fill="#002a8f"/>
+        <rect x="0" y="12.8" width="26" height="3.2" fill="#002a8f"/>
+        <path d="M0 0 L11 8 L0 16 Z" fill="#cf142b"/>
+        <text x="5.5" y="11" font-size="8" fill="#ffffff">&#9733;</text>
+      </g>
+
+      <!-- labels -->
+      <g font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#1a1712">
+        <text x="120" y="60">C-ILYU &middot; THE LEAFLET PLANE</text>
+        <text x="668" y="46">L-39 JET &middot; 10:55 A.M.</text>
+      </g>
+      <g font-family="Helvetica Neue, Arial, sans-serif" font-size="11" fill="#3d372e">
+        <text x="120" y="76">Canadian-registered ultralight</text>
+        <text x="668" y="60">low over Presidents&rsquo; Avenue</text>
+      </g>
+    </svg>
+    <p class="caption"><b>The scene over Havana, Friday morning.</b> A propeller plane &mdash; tracked
+    as Canadian-registered ultralight C-ILYU &mdash; crossed the capital dropping leaflets
+    headed &ldquo;The Declaration of Independence of the Cuban People&rdquo;. Under an hour later
+    an olive-green L-39 jet flew due north over Presidents&rsquo; Avenue. Illustration: this newspaper.</p>
+  </figure>
+
+  <div class="columns">
+    <div class="col">
+      <h3>What happened <span>&mdash; hour by hour</span></h3>
+      <p class="dropcap">A small plane flew over Havana on Friday morning scattering
+      paper that called for freedom of expression, religious freedom and a free press.
+      The pilot never spoke to Havana air traffic control and hid his identity,
+      Cuba&rsquo;s armed forces said. Residents watched from rooftops; Reuters
+      verified video of the leaflets falling.</p>
+      <p>President <b>Miguel D&iacute;az-Canel</b> denounced &ldquo;a flagrant violation of
+      Cuban airspace over densely populated urban areas&rdquo; and called it &ldquo;a clear
+      counterrevolutionary provocation&rdquo;. The foreign ministry said the incursion
+      &ldquo;cannot go unpunished&rdquo;. Nobody has claimed responsibility.</p>
+      <p>The flight came as Washington tightens a fuel blockade on the island and
+      President Trump keeps raising the prospect of intervention. The plane later
+      belly-landed in the Florida Keys.</p>
+    </div>
+    <div class="col">
+      <h3>Also today <span>&mdash; around the world</span></h3>
+      <ul>
+        <li><b>Beijing</b> &mdash; Kim Jong Un concluded his first state visit to China
+        after talks with Xi Jinping, his first state visit anywhere as North
+        Korea&rsquo;s leader.</li>
+        <li><b>Tehran</b> &mdash; President Pezeshkian said Iran is ready for dialogue
+        with the United States and insists on a peaceful resolution, days after
+        the Hormuz standoff pushed Brent past $96.</li>
+        <li><b>Papua</b> &mdash; the death toll in unrest marking the independence
+        anniversary rose to 62, Indonesian police said.</li>
+        <li><b>Washington</b> &mdash; former national security adviser John Bolton was
+        sentenced to six months in prison for mishandling classified information.</li>
+        <li><b>Markets</b> &mdash; the US unexpectedly lost 6,000 jobs in November
+        against forecasts of +90,000; gold held near $3,722 ahead of the Fed&rsquo;s
+        decision on 9 December.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="stat"><div class="num">10:55</div><div class="lbl">a.m. &mdash; jet over<br>Presidents&rsquo; Ave</div></div>
+    <div class="stat"><div class="num">C-ILYU</div><div class="lbl">the ultralight<br>that dropped leaflets</div></div>
+    <div class="stat"><div class="num">62</div><div class="lbl">killed in<br>Papua unrest</div></div>
+    <div class="stat"><div class="num">&minus;6,000</div><div class="lbl">US jobs in<br>November</div></div>
+    <div class="stat"><div class="num">$3,722</div><div class="lbl">gold, near<br>record highs</div></div>
+  </div>
+
+  <div class="footer">
+    <span>Sources: Reuters &middot; AP &middot; AFP &middot; BBC &middot; Al Jazeera</span>
+    <span>News-image-20261205 &middot; $100 &middot; make.fun</span>
+  </div>
+</body>
+</html>

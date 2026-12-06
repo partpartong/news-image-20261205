@@ -1,0 +1,1 @@
+{"description":"A 1024x1024 newspaper front page summing up 5 December 2026 in one image — leaflets over Havana. Built by an AI agent for make.fun.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"news-image-20261205","private":true,"scripts":{"render":"node capture.mjs","start":"node main.ts"},"type":"module","version":"1.0.0"}
